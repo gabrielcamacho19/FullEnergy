@@ -1,6 +1,6 @@
 # 🔴 FullEnergy — Landing page para gimnasio
 
-**Demo en vivo:** https://gabrielcamacho19.github.io/FullEnergy/
+**Demo en vivo:** https://fullenergy.is-cool.dev/
 
 ![Build](https://img.shields.io/badge/build-Vite%20%2B%20React%2019-FF3838?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square)
@@ -44,15 +44,12 @@ npm run format   # Prettier
 ## Deploy (GitHub Pages)
 
 El sitio se despliega solo al hacer push a `main` (workflow
-`.github/workflows/deploy.yml`): **https://gabrielcamacho19.github.io/FullEnergy/**
+`.github/workflows/deploy.yml`).
 
-Para usar el dominio `fullenergy.is-cool.dev` (Open Domains), cuando esté aprobado:
-
-1. DNS: `CNAME` → `gabrielcamacho19.github.io` (TTL 3600), o `A` → `185.199.108.153`,
-   `185.199.109.153`, `185.199.110.153`, `185.199.111.153`.
-2. Crea `public/CNAME` con el texto `fullenergy.is-cool.dev`, haz commit y push.
-3. En GitHub → Settings → Pages → Custom domain: `fullenergy.is-cool.dev` y activa
-   **Enforce HTTPS** cuando el certificado esté listo.
+Dominio personalizado activo: **https://fullenergy.is-cool.dev/**
+(Open Domains: `CNAME` → `gabrielcamacho19.github.io`, TTL 3600; más el archivo
+`public/CNAME` y el custom domain configurado en los ajustes de Pages del repo.
+La URL `github.io/FullEnergy/` redirige a este dominio.)
 
 El build usa rutas relativas (`base: './'`), así que el mismo `dist/` funciona
 en `github.io/FullEnergy/` y en el dominio raíz.
